@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Core Pages - Implementation Notes</title><link rel="stylesheet" href="styles.css"></head><body>
+<header class="header container"><img class="banner" src="banner.png" alt="banner">
+  <div class="nav">
+    <div class="brand"><img class="logo" src="logo.png" alt="logo"><div><div class="site-title">GroceryFast</div><div class="small">Implementation notes</div></div></div>
+    <nav class="navlinks"><a href="index.html">Home</a><a href="core_pages.html" class="active">Core Pages</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+<main class="container">
+  <h1>Implementation Notes</h1>
+  <section class="must">
+    <h3>Search &amp; Autocomplete</h3>
+    <p class="small">For demo: use a small JSON file of products and implement fuzzy matching. For production, use an API with search index.</p>
+
+    <h3>Auto-location</h3>
+    <p class="small">Use <code>navigator.geolocation</code> to request permission and reverse-geocode coordinates to an address.</p>
+
+    <h3>Recommendations</h3>
+    <p class="small">Start with simple rules: recently viewed, popular in area, and time-based picks. Use localStorage for demo persistence.</p>
+
+    <h3>Flash Deals</h3>
+    <p class="small">Use JS timers to implement countdowns. Clearly label start and end times in the admin panel.</p>
+
+    <h3>Cart &amp; Tracking</h3>
+    <p class="small">Persist cart in localStorage for demo. For tracking, simulate status updates and ETA for presentation.</p>
+  </section>
+</main>
+<footer class="footer container"><p class="small">Prepared for class submission.</p></footer>
+<script src="script.js"></script>
+</body></html>

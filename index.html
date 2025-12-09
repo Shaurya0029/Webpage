@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GroceryFast — Beautiful Homepage</title>
+
+  <!-- Google Font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Core Website Pages & Content Requirements — GroceryFast demo">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar container">
+      <div class="brand">
+        <!-- Inline SVG logo ensures it displays even if logo.png is missing -->
+        <svg class="logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GroceryFast logo">
+          <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+          <rect rx="18" width="100" height="100" fill="url(#g1)"/>
+          <text x="50" y="60" font-family="Inter, Arial" font-weight="700" font-size="42" fill="#fff" text-anchor="middle">GF</text>
+        </svg>
+
+        <div class="brand-text">
+          <div class="site-title">GroceryFast</div>
+          <div class="tagline">Fast, local grocery delivery</div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="location">Deliver to: <strong id="user-address">Sector 62</strong></div>
+        <button id="trackBtn" class="btn ghost">Track Order</button>
+        <button id="cartBtn" class="btn primary">Cart <span id="cart-count" class="cart-badge">0</span></button>
+      </div>
+    </div>
+
+    <!-- Inline banner SVG (replaces banner.png) -->
+    <div class="hero container" role="region" aria-label="Hero">
+      <div class="hero-left">
+        <h1>2. Core Website Pages &amp; Content Requirements</h1>
+        <p class="lead">Homepage — <strong>Purpose:</strong> Fastest path to ordering — minimize friction for repeat customers.</p>
+
+        <div class="search-area">
+          <input id="searchInput" class="search" type="search" placeholder="Search for products, e.g. milk, bread..." aria-label="Search">
+          <button id="searchBtn" class="btn primary">Search</button>
+        </div>
+
+        <div class="chips" aria-hidden="false">
+          <button class="chip">Groceries</button>
+          <button class="chip">Snacks</button>
+          <button class="chip">Health &amp; Beauty</button>
+          <button class="chip">Household</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Inline banner SVG image -->
+        <svg class="hero-banner" viewBox="0 0 1600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hero banner">
+          <defs>
+            <linearGradient id="bgrad" x1="0" x2="1">
+              <stop offset="0" stop-color="#f6fbff"/>
+              <stop offset="1" stop-color="#eaf7ff"/>
+            </linearGradient>
+          </defs>
+          <rect width="1600" height="400" rx="18" fill="url(#bgrad)"/>
+          <g transform="translate(60,60)">
+            <text x="0" y="60" font-family="Inter, Arial" font-weight="700" font-size="44" fill="#0f172a">Core Website Pages &amp; Content Requirements</text>
+            <text x="0" y="110" font-family="Inter, Arial" font-size="22" fill="#334155">Homepage — Fastest path to ordering</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="must" aria-labelledby="mustHeading">
+      <h2 id="mustHeading">Must Include</h2>
+      <ul class="features">
+        <li><strong>Minimal logo/branding</strong> — speed-focused design (lightweight assets).</li>
+        <li><strong>Primary CTA</strong> — Search with AI autocomplete (front and center).</li>
+        <li><strong>Auto-location</strong> — Show <em>Deliver to: [Address]</em>.</li>
+        <li><strong>Recommended products</strong> — Based on browsing history &amp; time of day.</li>
+        <li><strong>Quick-links</strong> — Groceries, Snacks, Health &amp; Beauty, Household.</li>
+        <li><strong>Flash deals</strong> — Rotating banner with timers.</li>
+        <li><strong>Your Cart</strong> — Floating persistent button.</li>
+        <li><strong>Delivery estimate</strong> — Shown near cart/header.</li>
+        <li><strong>Track Order</strong> — Quick access to active order tracking.</li>
+        <li><strong>Time-based personalization</strong> — Breakfast at 8am, dinner at 6pm.</li>
+      </ul>
+    </section>
+
+    <section class="products-grid" aria-label="Featured products">
+      <h2>Popular right now</h2>
+      <div class="grid">
+        <article class="product-card">
+          <div class="media"><img src="prod1.png" alt="Breakfast Cereal"></div>
+          <div class="body">
+            <h3>Breakfast Cereal</h3>
+            <p class="muted">Start your day with energy — 20% off this morning.</p>
+            <div class="card-row">
+              <div class="price">₹199 <span class="was">₹249</span></div>
+              <button class="btn outline add-to-cart">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="media"><img src="prod2.png" alt="Organic Milk"></div>
+          <div class="body">
+            <h3>Organic Milk</h3>
+            <p class="muted">Fresh &amp; local. Delivery in 30–45 mins.</p>
+            <div class="card-row">
+              <div class="price">₹89</div>
+              <button class="btn outline add-to-cart">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="media"><img src="prod3.png" alt="Fresh Bread"></div>
+          <div class="body">
+            <h3>Fresh Bread</h3>
+            <p class="muted">Baked today — perfect with your cereal.</p>
+            <div class="card-row">
+              <div class="price">₹49</div>
+              <button class="btn outline add-to-cart">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="flash-deals" aria-label="Flash deals">
+      <h2>Flash deals</h2>
+      <div class="deals-row">
+        <div class="deal-card">
+          <div>
+            <strong>Breakfast Flash Deal</strong>
+            <div class="muted">20% off breakfast essentials</div>
+          </div>
+          <div class="deal-right">
+            <div id="dealTimer1" class="deal-timer">--:--:--</div>
+            <button class="btn primary">Grab Now</button>
+          </div>
+        </div>
+
+        <div class="deal-card">
+          <div>
+            <strong>Snack Combo</strong>
+            <div class="muted">Buy 1 Get 1 — today only</div>
+          </div>
+          <div class="deal-right">
+            <div id="dealTimer2" class="deal-timer">--:--:--</div>
+            <button class="btn primary">Grab Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating cart (touch friendly) -->
+  <button id="floatingCart" class="floating-cart" aria-label="Open cart">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 3h2l1.5 9h11l1.5-6H6" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="floating-count" class="cart-count">0</span>
+  </button>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>Prepared for class assignment — submit this public URL to Google Classroom. Need edits? Contact: <strong>sha@example.com</strong></small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
